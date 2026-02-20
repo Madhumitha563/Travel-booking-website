@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Travel Booking</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h2>🌍 TravelGo</h2>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#booking">Book</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Explore Your Dream Destination</h1>
+    <input type="text" id="search" placeholder="Search destination...">
+  </section>
+
+  <!-- Destinations -->
+  <section id="destinations" class="destinations">
+    <h2>Popular Destinations</h2>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <!-- Booking -->
+  <section id="booking" class="booking">
+    <h2>Book Your Trip</h2>
+    <form id="bookingForm">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <select required>
+        <option value="">Select Destination</option>
+        <option>Paris</option>
+        <option>Maldives</option>
+        <option>Dubai</option>
+        <option>New York</option>
+      </select>
+      <input type="date" required>
+      <button type="submit">Book Now</button>
+    </form>
+    <p id="message"></p>
+  </section>
+
+  <footer>
+    <p>© 2026 TravelGo. All Rights Reserved.</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
